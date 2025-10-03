@@ -1,0 +1,239 @@
+!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>SkateShop - Patinetas Premium</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-skating me-2"></i>SkateShop
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#nosotros">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" id="cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span id="cart-count" class="badge bg-danger">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content text-white">
+                        <h1 class="display-4 fw-bold mb-4">Las Mejores Patinetas del Mercado</h1>
+                        <p class="lead mb-4">Descubre nuestra colección premium de patinetas para todos los niveles. Calidad, estilo y rendimiento en cada tabla.</p>
+                        <a href="#productos" class="btn btn-primary btn-lg me-3">Ver Productos</a>
+                        <a href="#nosotros" class="btn btn-outline-light btn-lg">Conocer Más</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="img/image.png text-center">
+                        <img src="img_j/a-few-custom-hand-drawn-skate-decks-ive-done-for-clients-v0-3fn732qmejne1.jpg" 
+                             alt="Skateboard" class="img  skateboard-float">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="productos" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold">Nuestros Productos</h2>
+                    <p class="lead text-muted">Patinetas de alta calidad para todos los estilos</p>
+                </div>
+            </div>
+            <div class="row" id="products-container">
+            </div>
+        </div>
+    </section>
+    <section id="nosotros" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="img_j/skateer.jpg" 
+                         alt="Skate Shop" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h2 class="display-5 fw-bold mb-4">Sobre SkateShop</h2>
+                        <p class="lead mb-4">Somos una tienda especializada en patinetas con más de 10 años de experiencia en el mercado. Nos dedicamos a ofrecer productos de la más alta calidad para skaters de todos los niveles.</p>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <div class="feature-item">
+                                    <i class="fas fa-award text-primary fs-3 mb-2"></i>
+                                    <h5>Calidad Premium</h5>
+                                    <p class="text-muted">Solo trabajamos con las mejores marcas del mercado</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="feature-item">
+                                    <i class="fas fa-shipping-fast text-primary fs-3 mb-2"></i>
+                                    <h5>Envío Rápido</h5>
+                                    <p class="text-muted">Entrega en 24-48 horas en toda la ciudad</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="feature-item">
+                                    <i class="fas fa-tools text-primary fs-3 mb-2"></i>
+                                    <h5>Servicio Técnico</h5>
+                                    <p class="text-muted">Reparación y mantenimiento especializado</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="feature-item">
+                                    <i class="fas fa-users text-primary fs-3 mb-2"></i>
+                                    <h5>Comunidad</h5>
+                                    <p class="text-muted">Únete a nuestra comunidad de skaters</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contacto" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold">Contáctanos</h2>
+                    <p class="lead text-muted">¿Tienes alguna pregunta? Estamos aquí para ayudarte</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <form id="contact-form" class="bg-light p-4 rounded shadow">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="nombre" class="form-label">Nombre</label>
+                                <input type="text" class="form-control" id="nombre" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Asunto</label>
+                            <input type="text" class="form-control" id="asunto" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="5" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg">Enviar Mensaje</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-md-4 text-center mb-4">
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt text-primary fs-2 mb-3"></i>
+                        <h5>Dirección</h5>
+                        <p class="text-muted">Av. Skate 123, Ciudad Deportiva</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <div class="contact-info">
+                        <i class="fas fa-phone text-primary fs-2 mb-3"></i>
+                        <h5>Teléfono</h5>
+                        <p class="text-muted">+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <div class="contact-info">
+                        <i class="fas fa-envelope text-primary fs-2 mb-3"></i>
+                        <h5>Email</h5>
+                        <p class="text-muted"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="50393e363f10233b31243523383f207e333f3d">[email&#160;protected]</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="fas fa-skating me-2"></i>SkateShop</h5>
+                    <p class="text-muted">Tu tienda de confianza para patinetas premium</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook fs-4"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram fs-4"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter fs-4"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-youtube fs-4"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-3">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0 text-muted">&copy; 2024 SkateShop. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="modal fade" id="cartModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Carrito de Compras</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="cart-items">
+                        <p class="text-muted">Tu carrito está vacío</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <div class="w-100">
+                        <div class="d-flex justify-content-between mb-3">
+                            <strong>Total: $<span id="cart-total">0</span></strong>
+                        </div>
+                        <button type="button" class="btn btn-primary w-100">Proceder al Pago</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script type="module" src="./java.js"></script>
+</body>
+
+</html>
